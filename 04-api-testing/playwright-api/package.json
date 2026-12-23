@@ -1,0 +1,20 @@
+{
+  "name": "playwright-api",
+  "version": "1.0.0",
+  "description": "API automated testing portfolio using Playwright",
+  "scripts": {
+    "test": "playwright test",
+    "test:report": "playwright show-report"
+  },
+  "keywords": [
+    "qa",
+    "api-testing",
+    "playwright",
+    "automation-testing"
+  ],
+  "author": "rodriguesadac",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1"
+  }
+}
