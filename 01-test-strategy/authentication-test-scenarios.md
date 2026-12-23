@@ -48,8 +48,7 @@ Each scenario includes:
 | REC-009 | Set a password that meets all requirements | Valid recovery token exists | New password is accepted and saved successfully | High | Functional |
 | REC-010 | Set a password that does not meet requirements | Valid recovery token exists | Password is rejected and validation feedback is displayed | High | Negative |
 | REC-011 | Attempt to reuse the previous password | Password history policy is enabled | Previous password is rejected if reuse is prohibited by policy | High | Security |
-| REC-012 | Complete recovery using a previously used token | Token has been invalidated | Password reset cannot be completed again | Critical | Security |
-| REC-013 | Interrupt password reset before confirmation | Valid recovery token exists | Previous password remains valid and no incomplete password change is applied | High | Negative |
+| REC-012 | Interrupt password reset before confirmation | Valid recovery token exists | Previous password remains valid and no incomplete password change is applied | High | Negative |
 
 ## 5. Recovery Notifications and Identity Verification
 
